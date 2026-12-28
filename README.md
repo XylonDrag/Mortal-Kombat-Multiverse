@@ -8,9 +8,11 @@ I made this game to be the fighting game of all fighting games, where all the be
 
 This is built off of the  Mugen Game Engine. Runs on PC and Android via Winlator Emulator.
 
-The zip file is 14gb, and is too big for Github, so I uploaded it to Google Drive. Download from the link below:
+Download the game from Google Drive (the full game is too big for GitHub):
 
-https://drive.google.com/file/d/1ntCHKjnPyVSfOlAVWpEWuY8m6xcZn52p/view?usp=sharing
+https://drive.google.com/drive/folders/17We4I64D9csTC376sVkype9G6CG8Vhv7
+
+Website: https://xylondrag.github.io/Mortal-Kombat-Multiverse/
 
 This is my Beta Version Release.
 
