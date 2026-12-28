@@ -53,21 +53,59 @@ Fan-made, non-commercial project. Mortal Kombat and all other franchises belong 
 
 [Beta history](docs/BETA-HISTORY.md) — the original beta version details, kept for history.
 
-![1001486319](https://github.com/user-attachments/assets/716e8d67-05d9-42e6-939f-4829f9c302b0)
 
 
-![1001486300](https://github.com/user-attachments/assets/a3b1b8d7-de86-4402-bfe4-5958ce4d6c9b)
 ![1001486298](https://github.com/user-attachments/assets/f161ce55-eebc-4d8e-b4ab-85a9563e24d6)
-![1001486296](https://github.com/user-attachments/assets/892fff56-9558-4d86-974c-128489ee9afe)
 ![1001486294](https://github.com/user-attachments/assets/2edea930-823c-476c-bf47-98f8bd79d469)
-![1001486292](https://github.com/user-attachments/assets/c9e9ca95-32b7-4856-8119-2193e9f9d595)
 ![1001486290](https://github.com/user-attachments/assets/8c0cd61e-552b-405c-9582-c5b8d350a356)
-![1001486288](https://github.com/user-attachments/assets/40ad9e4c-de76-46af-9f1e-6005b9f61db1)
 ![1001486286](https://github.com/user-attachments/assets/49825179-d577-4b48-9a35-7866b5f5f024)
-![1001486284](https://github.com/user-attachments/assets/f4bfef6f-fbf5-4e23-a622-5fd68286b6cd)
 ![1001486282](https://github.com/user-attachments/assets/ef9b3fd2-a434-462c-bcbf-dc14d6e2ddc2)
-![1001486280](https://github.com/user-attachments/assets/e830fd03-63f2-4092-a451-2e01fdd688cd)
 ![1001486278](https://github.com/user-attachments/assets/25acb2c5-69d1-42c7-92c6-c8b852c5a66c)
-![1001486276](https://github.com/user-attachments/assets/39070dc4-8e9e-4744-90b7-fbe7a92ef179)
 ![1001486274](https://github.com/user-attachments/assets/bc9a5d00-e26a-4f4c-972c-5bac65fc05f3)
-![1001486302](https://github.com/user-attachments/assets/f7d55ada-92f0-4637-b1a0-f08f2d240ed7)
+
+## Screenshots
+
+![Mortal Kombat Multiverse logo](docs/logo.jpg)
+
+![MK Multiverse collage](docs/collage.png)
+
+### Beta screenshots
+
+All screenshots from the beta version, kept here on the V2 page:
+
+![Beta screenshot beta-01-MORTAL-KOMBAT-MULTIVERSE.png](docs/screenshots/beta-01-MORTAL-KOMBAT-MULTIVERSE.png)
+
+![Beta screenshot beta-02-1-0.png](docs/screenshots/beta-02-1-0.png)
+
+![Beta screenshot beta-03-1001486319.jpg](docs/screenshots/beta-03-1001486319.jpg)
+
+![Beta screenshot beta-04-1001486300.jpg](docs/screenshots/beta-04-1001486300.jpg)
+
+![Beta screenshot beta-05-1001486298.jpg](docs/screenshots/beta-05-1001486298.jpg)
+
+![Beta screenshot beta-06-1001486296.jpg](docs/screenshots/beta-06-1001486296.jpg)
+
+![Beta screenshot beta-07-1001486294.jpg](docs/screenshots/beta-07-1001486294.jpg)
+
+![Beta screenshot beta-08-1001486292.jpg](docs/screenshots/beta-08-1001486292.jpg)
+
+![Beta screenshot beta-09-1001486290.jpg](docs/screenshots/beta-09-1001486290.jpg)
+
+![Beta screenshot beta-10-1001486288.jpg](docs/screenshots/beta-10-1001486288.jpg)
+
+![Beta screenshot beta-11-1001486286.jpg](docs/screenshots/beta-11-1001486286.jpg)
+
+![Beta screenshot beta-12-1001486284.jpg](docs/screenshots/beta-12-1001486284.jpg)
+
+![Beta screenshot beta-13-1001486282.jpg](docs/screenshots/beta-13-1001486282.jpg)
+
+![Beta screenshot beta-14-1001486280.jpg](docs/screenshots/beta-14-1001486280.jpg)
+
+![Beta screenshot beta-15-1001486278.jpg](docs/screenshots/beta-15-1001486278.jpg)
+
+![Beta screenshot beta-16-1001486276.jpg](docs/screenshots/beta-16-1001486276.jpg)
+
+![Beta screenshot beta-17-1001486274.jpg](docs/screenshots/beta-17-1001486274.jpg)
+
+![Beta screenshot beta-18-1001486302.jpg](docs/screenshots/beta-18-1001486302.jpg)
+
