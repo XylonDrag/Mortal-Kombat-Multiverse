@@ -34,7 +34,7 @@ YouTube playlist: https://youtube.com/playlist?list=PLvoffHnqpsQjq8NDUvU2ZeCpDrA
 
 Dear Mortal Kombat Warrior (Mugen user)
 
-This Screenpack is Built for the Mugen 1.1b1 Engine. Follow the Instructions from Shao Kahn (below) or else you'll deserve to be finished (the game may not work).
+This Screenpack is Built for the Mugen 1.1b1 Engine. Follow the Instructions from Shao Kahn (below) or else you'll deserve to be finished.
 
 I. Extract everything in the Mugen 1.1b1 folder.
 II. Replace all of the files by clicking YES.
